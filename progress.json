@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:35:48.874Z",
+  "generated_at": "2026-12-24T14:16:34.087Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -63,6 +63,19 @@
       "path": "math/0165-floating-point-formats-exponent-mantissa-range-and-resolution",
       "first_solved_at": "2026-12-17T22:35:48.887Z",
       "last_pushed_at": "2026-12-17T22:35:48.887Z"
+    },
+    "intuition:ask-the-wrong-crowd": {
+      "kind": "intuition",
+      "id": "ask-the-wrong-crowd",
+      "title": "Ask the wrong crowd",
+      "difficulty": "easy",
+      "category": "Learning from rewards",
+      "url": "https://www.deep-ml.com/intuition/ask-the-wrong-crowd",
+      "path": "intuition/ask-the-wrong-crowd-ask-the-wrong-crowd",
+      "first_solved_at": "2026-12-24T14:15:09.849Z",
+      "last_pushed_at": "2026-12-24T14:15:09.849Z",
+      "language": "python",
+      "lines": 13
     }
   }
 }
