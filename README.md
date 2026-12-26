@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**12** solved · 9 problems · 0 labs · 1 math · 2 intuition
+**13** solved · 10 problems · 0 labs · 1 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -12,6 +12,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Count rows per group](https://www.deep-ml.com/problems/1107) | easy | 2026-12-26 | [solution](problems/1107-count-rows-per-group) |
 | [Dot Product Calculator](https://www.deep-ml.com/problems/83) | easy | 2026-12-13 | [solution](problems/0083-dot-product-calculator) |
 | [Filter rows with WHERE](https://www.deep-ml.com/problems/1103) | easy | 2026-12-26 | [solution](problems/1103-filter-rows-with-where) |
 | [Matrix-Vector Dot Product](https://www.deep-ml.com/problems/1) | easy | 2026-12-13 | [solution](problems/0001-matrix-vector-dot-product) |
