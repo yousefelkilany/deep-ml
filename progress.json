@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T20:39:51.914Z",
+  "generated_at": "2026-12-26T20:41:44.725Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -180,6 +180,19 @@
       "last_pushed_at": "2026-12-26T20:38:23.189Z",
       "language": "sql",
       "lines": 4
+    },
+    "problem:1109": {
+      "kind": "problem",
+      "id": "1109",
+      "title": "Your first JOIN",
+      "difficulty": "easy",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/1109",
+      "path": "problems/1109-your-first-join",
+      "first_solved_at": "2026-12-26T20:40:16.247Z",
+      "last_pushed_at": "2026-12-26T20:40:16.247Z",
+      "language": "sql",
+      "lines": 5
     }
   }
 }
